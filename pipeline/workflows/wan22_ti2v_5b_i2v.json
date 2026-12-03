@@ -1,0 +1,138 @@
+﻿{
+    "1":  {
+              "inputs":  {
+                             "weight_dtype":  "default",
+                             "unet_name":  "wan2.2_ti2v_5B_fp16.safetensors"
+                         },
+              "class_type":  "UNETLoader"
+          },
+    "2":  {
+              "inputs":  {
+                             "device":  "default",
+                             "clip_name":  "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+                             "type":  "wan"
+                         },
+              "class_type":  "CLIPLoader"
+          },
+    "3":  {
+              "inputs":  {
+                             "vae_name":  "wan2.2_vae.safetensors"
+                         },
+              "class_type":  "VAELoader"
+          },
+    "4":  {
+              "inputs":  {
+                             "model":  [
+                                           "1",
+                                           0
+                                       ],
+                             "shift":  8
+                         },
+              "class_type":  "ModelSamplingSD3"
+          },
+    "5":  {
+              "inputs":  {
+                             "clip":  [
+                                          "2",
+                                          0
+                                      ],
+                             "text":  "The camera slowly pushes forward straight into the pupil of the eye, the reflected city grows until it fills the whole frame, smooth continuous forward motion, cinematic, no cuts"
+                         },
+              "class_type":  "CLIPTextEncode"
+          },
+    "6":  {
+              "inputs":  {
+                             "clip":  [
+                                          "2",
+                                          0
+                                      ],
+                             "text":  "static, blurry, jitter, cut, text, watermark, deformed, extra limbs, low quality"
+                         },
+              "class_type":  "CLIPTextEncode"
+          },
+    "7":  {
+              "inputs":  {
+                             "image":  "s01_eye.png"
+                         },
+              "class_type":  "LoadImage"
+          },
+    "8":  {
+              "inputs":  {
+                             "batch_size":  1,
+                             "width":  832,
+                             "vae":  [
+                                         "3",
+                                         0
+                                     ],
+                             "length":  49,
+                             "start_image":  [
+                                                 "7",
+                                                 0
+                                             ],
+                             "height":  480
+                         },
+              "class_type":  "Wan22ImageToVideoLatent"
+          },
+    "9":  {
+              "inputs":  {
+                             "denoise":  1,
+                             "seed":  201,
+                             "negative":  [
+                                              "6",
+                                              0
+                                          ],
+                             "cfg":  5,
+                             "sampler_name":  "uni_pc",
+                             "latent_image":  [
+                                                  "8",
+                                                  0
+                                              ],
+                             "scheduler":  "simple",
+                             "model":  [
+                                           "4",
+                                           0
+                                       ],
+                             "steps":  20,
+                             "positive":  [
+                                              "5",
+                                              0
+                                          ]
+                         },
+              "class_type":  "KSampler"
+          },
+    "10":  {
+               "inputs":  {
+                              "samples":  [
+                                              "9",
+                                              0
+                                          ],
+                              "vae":  [
+                                          "3",
+                                          0
+                                      ]
+                          },
+               "class_type":  "VAEDecode"
+           },
+    "11":  {
+               "inputs":  {
+                              "images":  [
+                                             "10",
+                                             0
+                                         ],
+                              "fps":  24
+                          },
+               "class_type":  "CreateVideo"
+           },
+    "12":  {
+               "inputs":  {
+                              "format":  "auto",
+                              "codec":  "auto",
+                              "filename_prefix":  "zoom/c01_eye_to_city",
+                              "video":  [
+                                            "11",
+                                            0
+                                        ]
+                          },
+               "class_type":  "SaveVideo"
+           }
+}

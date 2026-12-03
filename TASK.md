@@ -16,7 +16,7 @@ Dua tugas ini tidak saling bergantung dan bisa dikerjakan paralel.
 ## Fase 0 — Bukti konsep rantai
 
 - [x] T0.1 Gambar adegan 1 (mata, pupil di tengah) (S)
-- [ ] T0.2 Klip zoom pertama dengan Wan 2.2 5B, 49 frame (M) ← T0.1
+- [x] T0.2 Klip zoom pertama dengan Wan 2.2 5B, 49 frame (M) ← T0.1
 - [ ] T0.3 Periksa gerak: zoom lurus, kota muncul di pupil (S) ← T0.2
 - [ ] T0.4 Ekstrak dan bersihkan frame terakhir jadi adegan 2 (M) ← T0.3
 - [ ] T0.5 Klip kedua dan uji sambungan dengan klip pertama (M) ← T0.4
@@ -84,4 +84,5 @@ Gerbang: lanjut ke Fase 1 hanya bila T0.5 lulus atau hibrida dipilih.
 - [ ] Versi portrait
 - [ ] Dunia tambahan atau cabang
 - [ ] Unggah gambar sendiri sebagai adegan pertama
+
 
