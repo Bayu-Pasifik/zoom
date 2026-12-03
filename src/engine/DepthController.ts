@@ -158,8 +158,8 @@ export class DepthController {
       if (e.key === ' ' && t?.tagName === 'BUTTON') return;
       let handled = true;
       switch (e.key) {
-        case 'ArrowDown': case 'ArrowRight': this.reduced ? this.stepScene(1) : this.addFrames(20); break;
-        case 'ArrowUp': case 'ArrowLeft': this.reduced ? this.stepScene(-1) : this.addFrames(-20); break;
+        case 'ArrowDown': case 'ArrowRight': if (this.reduced) this.stepScene(1); else this.addFrames(20); break;
+        case 'ArrowUp': case 'ArrowLeft': if (this.reduced) this.stepScene(-1); else this.addFrames(-20); break;
         case 'PageDown': this.stepScene(1); break;
         case 'PageUp': this.stepScene(-1); break;
         case ' ': this.stepScene(e.shiftKey ? -1 : 1); break;

@@ -55,6 +55,22 @@ export class CanvasRenderer {
     }
   }
 
+  /** Salin isi kanvas saat ini (untuk transisi reduced motion). */
+  snapshot(): HTMLCanvasElement {
+    const c = document.createElement('canvas');
+    c.width = this.canvas.width; c.height = this.canvas.height;
+    c.getContext('2d')?.drawImage(this.canvas, 0, 0);
+    return c;
+  }
+
+  /** Gambar salinan lama di atas frame baru dengan opasitas alpha (memudar keluar). */
+  overlay(snap: HTMLCanvasElement, alpha: number) {
+    if (alpha <= 0) return;
+    this.ctx.globalAlpha = Math.min(1, alpha);
+    this.ctx.drawImage(snap, 0, 0);
+    this.ctx.globalAlpha = 1;
+  }
+
   get size() { return { w: this.cssW, h: this.cssH }; }
 
   destroy() { this.ro.disconnect(); }

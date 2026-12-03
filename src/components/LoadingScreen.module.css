@@ -1,0 +1,15 @@
+.screen {
+  position: fixed; inset: 0; z-index: 50; display: grid; place-items: center;
+  background: var(--bg); transition: opacity 600ms var(--ease), visibility 600ms;
+}
+.screen[data-hidden='true'] { opacity: 0; visibility: hidden; pointer-events: none; }
+.box { display: grid; gap: 16px; justify-items: center; }
+.text { margin: 0; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.bar { width: min(240px, 60vw); height: 2px; background: rgba(232, 230, 223, 0.15); overflow: hidden; }
+.fill { height: 100%; background: var(--accent); transform-origin: left; transition: transform 200ms linear; }
+.button {
+  font: inherit; color: var(--fg); background: transparent; border: 1px solid var(--muted);
+  padding: 8px 18px; cursor: pointer; letter-spacing: 0.08em;
+}
+.button:hover { border-color: var(--accent); }
+.button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
