@@ -5,13 +5,13 @@ Daftar tugas yang bisa dicentang. Rincian dan kriteria selesai tiap tugas ada di
 Legenda: `[ ]` belum, `[~]` sedang dikerjakan, `[x]` selesai, `[-]` dilewati (lihat DECISIONS.md). Ukuran: S < 1 jam, M beberapa jam, L sehari+.
 Dependensi ditulis sebagai `← ID`.
 
-Terakhir diperbarui: 2026-12-03
+Terakhir diperbarui: 2026-12-03 (v1.0.0 dirilis)
 
 ## Sekarang
 
-- [x] T2.1 Scaffold Vite + React + TypeScript (S)
+- [~] T3.10 sisa: Lighthouse mobile >= 85 dan uji perangkat nyata (Safari iOS, Chrome Android, Firefox). Lihat docs/TESTING.md bagian 7.
 
-Dua tugas ini tidak saling bergantung dan bisa dikerjakan paralel.
+Selain itu semua tugas v1 selesai atau sengaja dilewati (T0.3-T0.5, T3.7, T4.4).
 
 ## Fase 0 — Bukti konsep rantai
 
@@ -68,7 +68,7 @@ Gerbang: T0.3 gagal (Wan tidak zoom lurus), hibrida dipilih di T0.6 (D10). T0.3-
 - [x] T4.3 Cache panjang untuk `frames/` (S) ← T4.2
 - [-] T4.4 Domain kustom dan HTTPS (S, opsional) ← T4.2
 - [x] T4.5 README publik, gambar sampul, rekaman layar (S) ← T3.10
-- [ ] T4.6 Tag rilis v1.0.0 (S) ← T4.5
+- [x] T4.6 Tag rilis v1.0.0 (S) ← T4.5
 
 ## Pertanyaan terbuka (blokir bila belum dijawab)
 
@@ -76,7 +76,7 @@ Gerbang: T0.3 gagal (Wan tidak zoom lurus), hibrida dipilih di T0.6 (D10). T0.3-
 - [ ] Perlu versi portrait? (tidak blokir v1)
 - [x] Gaya visual final: sinematik surealis (D5)
 - [x] Audio di v1: tidak (D6, T3.7 dilewati)
-- [ ] Nama dan domain publik (blokir T4.4)
+- [ ] Nama dan domain publik (T4.4 dilewati; situs di https://bayu-pasifik.github.io/zoom/)
 
 ## Setelah v1
 
