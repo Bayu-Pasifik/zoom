@@ -41,7 +41,7 @@ Gerbang: T0.3 gagal (Wan tidak zoom lurus), hibrida dipilih di T0.6 (D10). T0.3-
 - [x] T2.10 Aset sementara agar web jalan tanpa aset AI (S) ← T2.1
 - [x] T2.2 Tipe dan hook `useManifest` (S) ← T2.1
 - [x] T2.3 Engine `DepthController`: wheel, sentuhan, keyboard, lerp, inersia (M) ← T2.1
-- [ ] T2.4 Engine `FrameLoader`: muat progresif, jendela `ImageBitmap` (L) ← T2.2, T2.10
+- [x] T2.4 Engine `FrameLoader`: muat progresif, jendela `ImageBitmap` (L) ← T2.2, T2.10
 - [ ] T2.5 Engine `CanvasRenderer`: draw, crossfade, DPR maks 2 (M) ← T2.2
 - [ ] T2.6 Komponen `<ZoomCanvas>` membungkus engine lewat ref (M) ← T2.3, T2.4, T2.5
 - [ ] T2.7 Loop dua arah dengan modulo (S) ← T2.6
