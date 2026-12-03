@@ -64,6 +64,12 @@ Pertanyaan terbuka terjawab: resolusi final, orientasi landscape (D4), gaya sine
 Keputusan: #lapisan-N memakai nomor yang sama dengan indikator UI (00 Mata ... 04 Dunia lain); #lapisan-3 = Gerbang. PRD F9 menyebut #lapisan-3 sebagai Gudang (penomoran 1-based); DESIGN dan indikator 0-based yang dipakai.
 Audio ambient (T3.7) dilewati di v1 sesuai D6; tombol suara tidak ada di Header.
 
+## D13 — Hanya WebP, tanpa AVIF (2026-12-03)
+
+Keputusan: v1 memakai WebP kualitas 72. AVIF tidak dipakai. Paket dipisah (react terpisah dari aplikasi).
+Ukuran terukur: total frame 7,8 MB; muat awal ±1,6 MB (JS 163 KB, font latin ±50 KB, adegan 1 ±1,3 MB); semuanya di bawah anggaran (40 MB / 3 MB).
+Alasan: anggaran sudah longgar, WebP didukung semua peramban sasaran, AVIF menambah biaya dekode di ponsel.
+
 ## Hal yang masih perlu data
 
 | Item | Cara memutuskan |
