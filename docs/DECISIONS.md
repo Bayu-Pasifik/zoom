@@ -70,6 +70,11 @@ Keputusan: v1 memakai WebP kualitas 72. AVIF tidak dipakai. Paket dipisah (react
 Ukuran terukur: total frame 7,8 MB; muat awal ±1,6 MB (JS 163 KB, font latin ±50 KB, adegan 1 ±1,3 MB); semuanya di bawah anggaran (40 MB / 3 MB).
 Alasan: anggaran sudah longgar, WebP didukung semua peramban sasaran, AVIF menambah biaya dekode di ponsel.
 
+## D14 — Tanpa Git LFS, frame langsung di repo (2026-12-03)
+
+Keputusan: public/frames (7,8 MB, 360 berkas) di-commit biasa; repo 7,9 MB. Git LFS tidak dipakai.
+Alasan: jauh di bawah batas repo, dan LFS mempersulit GitHub Pages dan clone.
+
 ## Hal yang masih perlu data
 
 | Item | Cara memutuskan |
