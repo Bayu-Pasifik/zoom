@@ -54,7 +54,7 @@ Gerbang: T0.3 gagal (Wan tidak zoom lurus), hibrida dipilih di T0.6 (D10). T0.3-
 - [x] T3.2 `<LayerRail>` dengan lompat halus (M) ← T2.7, T2.9
 - [x] T3.3 `<Hint>` hilang setelah interaksi pertama (S) ← T2.9
 - [x] T3.4 `<StepButtons>` dan mode reduced motion (M) ← T2.7
-- [ ] T3.5 Deep link `#lapisan-N` (S) ← T2.7
+- [x] T3.5 Deep link `#lapisan-N` (S) ← T2.7
 - [ ] T3.6 Grain film dan skala halus (S) ← T2.6
 - [ ] T3.7 Tombol suara dan ambient, mati default (M, opsional)
 - [ ] T3.8 SEO, Open Graph, favicon, judul (S)
