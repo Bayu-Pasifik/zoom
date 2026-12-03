@@ -55,7 +55,8 @@ export class ZoomEngine {
     store.set({ isLoading: true, progress: 0, error: null });
     this.last = performance.now();
     this.raf = requestAnimationFrame(this.frame);
-    await this.loader.loadScene(this.startScene, p => store.set({ progress: p }));
+    // Cukup 12 frame pertama agar bisa digulir cepat (PRD F6); sisanya dimuat sambil jalan.
+    await this.loader.loadScene(this.startScene, p => store.set({ progress: p }), 12);
     this.loader.unpinAll();
     store.set({ isLoading: false, progress: 1 });
     this.dirty = true;

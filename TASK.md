@@ -59,7 +59,7 @@ Gerbang: T0.3 gagal (Wan tidak zoom lurus), hibrida dipilih di T0.6 (D10). T0.3-
 - [-] T3.7 Tombol suara dan ambient, mati default (M, opsional)
 - [x] T3.8 SEO, Open Graph, favicon, judul (S)
 - [x] T3.9 Optimasi ukuran: WebP/AVIF, kualitas, pemisahan paket (M) ← T1.9, T2.6
-- [ ] T3.10 Uji perangkat dan Lighthouse (M) ← T3.9, lihat [docs/TESTING.md](docs/TESTING.md)
+- [~] T3.10 Uji perangkat dan Lighthouse (M) ← T3.9, lihat [docs/TESTING.md](docs/TESTING.md)
 
 ## Fase 4 — Taruh di web
 

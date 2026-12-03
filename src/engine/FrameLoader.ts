@@ -85,9 +85,9 @@ export class FrameLoader {
     this.pump();
   }
 
-  /** Tahan frame satu adegan di memori dan tunggu sampai semuanya termuat. */
-  async loadScene(scene: number, onProgress?: (p: number) => void): Promise<void> {
-    const start = this.starts[scene], n = this.manifest.scenes[scene].frames;
+  /** Tahan frame awal adegan di memori dan tunggu sampai minFrames pertama termuat (default semuanya). Sisanya lanjut di latar belakang. */
+  async loadScene(scene: number, onProgress?: (p: number) => void, minFrames?: number): Promise<void> {
+    const start = this.starts[scene], n = Math.min(minFrames ?? Infinity, this.manifest.scenes[scene].frames);
     const idx = Array.from({ length: n }, (_, i) => start + i);
     idx.forEach(g => this.pinned.add(g));
     this.update(start, 1);
