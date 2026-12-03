@@ -1,0 +1,12 @@
+:root {
+  --bg: #05070a;
+  --fg: #e8e6df;
+  --muted: #8b9097;
+  --accent: #f2a65a;
+  --scrim: rgba(5, 7, 10, 0.55);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --font-ui: 'Space Grotesk', system-ui, sans-serif;
+  --font-title: 'Fraunces', Georgia, serif;
+}
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; height: 100%; background: var(--bg); color: var(--fg); font-family: var(--font-ui); overflow: hidden; overscroll-behavior: none; }
