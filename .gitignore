@@ -1,0 +1,4 @@
+﻿pipeline/work/
+node_modules/
+dist/
+*.log

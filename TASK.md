@@ -1,0 +1,87 @@
+﻿# TASK — Zoom Tanpa Batas
+
+Daftar tugas yang bisa dicentang. Rincian dan kriteria selesai tiap tugas ada di [docs/ROADMAP.md](docs/ROADMAP.md).
+
+Legenda: `[ ]` belum, `[~]` sedang dikerjakan, `[x]` selesai. Ukuran: S < 1 jam, M beberapa jam, L sehari+.
+Dependensi ditulis sebagai `← ID`.
+
+Terakhir diperbarui: 2026-12-03
+
+## Sekarang
+
+- [ ] T2.1 Scaffold Vite + React + TypeScript (S)
+
+Dua tugas ini tidak saling bergantung dan bisa dikerjakan paralel.
+
+## Fase 0 — Bukti konsep rantai
+
+- [x] T0.1 Gambar adegan 1 (mata, pupil di tengah) (S)
+- [ ] T0.2 Klip zoom pertama dengan Wan 2.2 5B, 49 frame (M) ← T0.1
+- [ ] T0.3 Periksa gerak: zoom lurus, kota muncul di pupil (S) ← T0.2
+- [ ] T0.4 Ekstrak dan bersihkan frame terakhir jadi adegan 2 (M) ← T0.3
+- [ ] T0.5 Klip kedua dan uji sambungan dengan klip pertama (M) ← T0.4
+- [ ] T0.6 Putuskan Wan penuh atau hibrida, catat di DECISIONS.md (S) ← T0.5
+
+Gerbang: lanjut ke Fase 1 hanya bila T0.5 lulus atau hibrida dipilih.
+
+## Fase 1 — Rantai aset lengkap
+
+- [ ] T1.1 Simpan graf ComfyUI T2I dan I2V sebagai templat JSON (S) ← T0.2
+- [ ] T1.2 Skrip `chain.ps1` untuk satu klip berikutnya (M) ← T1.1
+- [ ] T1.3 Beberapa kandidat per klip dan pemilihan (M) ← T1.2
+- [ ] T1.4 Render adegan 1-6 (L) ← T0.6, T1.3
+- [ ] T1.5 Klip penutup kembali ke adegan 1 / loop (M) ← T1.4
+- [ ] T1.6 Koreksi warna dan pembersihan frame sambungan (M) ← T1.4
+- [ ] T1.7 `check-seams.ps1` pemeriksa sambungan (M) ← T1.4
+- [ ] T1.8 Putuskan dan upscale ke resolusi final (M) ← T1.5, T1.6
+- [ ] T1.9 Ekstrak frame WebP dan buat `manifest.json` (M) ← T1.8
+
+## Fase 2 — Aplikasi React
+
+- [ ] T2.1 Vite + React + TS, `base: './'`, ESLint (S)
+- [ ] T2.10 Aset sementara agar web jalan tanpa aset AI (S) ← T2.1
+- [ ] T2.2 Tipe dan hook `useManifest` (S) ← T2.1
+- [ ] T2.3 Engine `DepthController`: wheel, sentuhan, keyboard, lerp, inersia (M) ← T2.1
+- [ ] T2.4 Engine `FrameLoader`: muat progresif, jendela `ImageBitmap` (L) ← T2.2, T2.10
+- [ ] T2.5 Engine `CanvasRenderer`: draw, crossfade, DPR maks 2 (M) ← T2.2
+- [ ] T2.6 Komponen `<ZoomCanvas>` membungkus engine lewat ref (M) ← T2.3, T2.4, T2.5
+- [ ] T2.7 Loop dua arah dengan modulo (S) ← T2.6
+- [ ] T2.8 `<LoadingScreen>` dengan progres adegan 1 (S) ← T2.6
+- [ ] T2.9 Store ringan untuk `layer`, `isLoading`, `hasInteracted` (S) ← T2.1
+
+## Fase 3 — UI dan poles
+
+- [ ] T3.1 `<DepthIndicator>` (S) ← T2.9
+- [ ] T3.2 `<LayerRail>` dengan lompat halus (M) ← T2.7, T2.9
+- [ ] T3.3 `<Hint>` hilang setelah interaksi pertama (S) ← T2.9
+- [ ] T3.4 `<StepButtons>` dan mode reduced motion (M) ← T2.7
+- [ ] T3.5 Deep link `#lapisan-N` (S) ← T2.7
+- [ ] T3.6 Grain film dan skala halus (S) ← T2.6
+- [ ] T3.7 Tombol suara dan ambient, mati default (M, opsional)
+- [ ] T3.8 SEO, Open Graph, favicon, judul (S)
+- [ ] T3.9 Optimasi ukuran: WebP/AVIF, kualitas, pemisahan paket (M) ← T1.9, T2.6
+- [ ] T3.10 Uji perangkat dan Lighthouse (M) ← T3.9, lihat [docs/TESTING.md](docs/TESTING.md)
+
+## Fase 4 — Taruh di web
+
+- [ ] T4.1 Repo GitHub, Git LFS atau hosting aset terpisah (S)
+- [ ] T4.2 GitHub Actions: build lalu deploy ke Pages (S) ← T4.1
+- [ ] T4.3 Cache panjang untuk `frames/` (S) ← T4.2
+- [ ] T4.4 Domain kustom dan HTTPS (S, opsional) ← T4.2
+- [ ] T4.5 README publik, gambar sampul, rekaman layar (S) ← T3.10
+- [ ] T4.6 Tag rilis v1.0.0 (S) ← T4.5
+
+## Pertanyaan terbuka (blokir bila belum dijawab)
+
+- [ ] Resolusi final: 832x480 di-upscale atau 1280x704? (blokir T1.8)
+- [ ] Perlu versi portrait? (tidak blokir v1)
+- [ ] Gaya visual final (blokir T1.4)
+- [ ] Audio di v1? (blokir T3.7)
+- [ ] Nama dan domain publik (blokir T4.4)
+
+## Setelah v1
+
+- [ ] Versi portrait
+- [ ] Dunia tambahan atau cabang
+- [ ] Unggah gambar sendiri sebagai adegan pertama
+
