@@ -51,7 +51,7 @@ Gerbang: T0.3 gagal (Wan tidak zoom lurus), hibrida dipilih di T0.6 (D10). T0.3-
 ## Fase 3 — UI dan poles
 
 - [x] T3.1 `<DepthIndicator>` (S) ← T2.9
-- [ ] T3.2 `<LayerRail>` dengan lompat halus (M) ← T2.7, T2.9
+- [x] T3.2 `<LayerRail>` dengan lompat halus (M) ← T2.7, T2.9
 - [ ] T3.3 `<Hint>` hilang setelah interaksi pertama (S) ← T2.9
 - [ ] T3.4 `<StepButtons>` dan mode reduced motion (M) ← T2.7
 - [ ] T3.5 Deep link `#lapisan-N` (S) ← T2.7
