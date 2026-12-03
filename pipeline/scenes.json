@@ -1,0 +1,13 @@
+{
+  "style": "cinematic surreal photograph, soft dramatic lighting, muted saturation, teal and warm amber palette, subtle film grain, ultra detailed, no text, no logo",
+  "width": 1600,
+  "height": 896,
+  "scenes": [
+    { "id": "s01", "name": "eye", "prompt": "Extreme macro photograph of a huge human eye filling the frame, green-grey iris with fine fibers, a very large dilated black pupil exactly in the center of the frame, a tiny reflection of a dusk city skyline inside the pupil, symmetrical composition, centered" },
+    { "id": "s02", "name": "city", "prompt": "Aerial view of a dusk city with glowing orange lights, a narrow street converging to a single old warehouse exactly at the center of the frame, one-point perspective, vanishing point in the exact center, symmetrical composition, centered" },
+    { "id": "s03", "name": "street", "prompt": "Wet empty street at night with fog between old brick buildings, one-point perspective, a half-open large steel warehouse door exactly at the center of the frame, warm light spilling from the door, vanishing point in the exact center, symmetrical composition" },
+    { "id": "s04", "name": "warehouse", "prompt": "Dark dusty abandoned warehouse interior with beams of light, long corridor in one-point perspective, a single glowing doorway of bright light exactly at the center of the frame at the far end, vanishing point in the exact center, symmetrical composition" },
+    { "id": "s05", "name": "portal", "prompt": "A glowing circular portal of warm light exactly at the center of the frame, edges shimmering, seen through a dark stone archway, a strange landscape faintly visible inside the portal, symmetrical composition, centered" },
+    { "id": "s06", "name": "otherworld", "prompt": "Alien landscape with floating islands and a sky with two suns, a giant eye forming in the clouds exactly at the center of the sky, a dark pupil in the exact center of the frame, symmetrical composition, centered" }
+  ]
+}

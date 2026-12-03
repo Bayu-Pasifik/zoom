@@ -24,18 +24,17 @@ Dua tugas ini tidak saling bergantung dan bisa dikerjakan paralel.
 
 Gerbang: T0.3 gagal (Wan tidak zoom lurus), hibrida dipilih di T0.6 (D10). T0.3-T0.5 dilewati. Lanjut ke Fase 1 dengan jalur hibrida.
 
-## Fase 1 — Rantai aset lengkap
+## Fase 1 — Aset hibrida (D10)
 
 - [x] T1.1 Simpan graf ComfyUI T2I dan I2V sebagai templat JSON (S) ← T0.2
-- [ ] T1.2 Skrip `chain.ps1` untuk satu klip berikutnya (M) ← T1.1
-- [ ] T1.3 Beberapa kandidat per klip dan pemilihan (M) ← T1.2
-- [ ] T1.4 Render adegan 1-6 (L) ← T0.6, T1.3
-- [ ] T1.5 Klip penutup kembali ke adegan 1 / loop (M) ← T1.4
-- [ ] T1.6 Koreksi warna dan pembersihan frame sambungan (M) ← T1.4
-- [ ] T1.7 `check-seams.ps1` pemeriksa sambungan (M) ← T1.4
-- [ ] T1.8 Putuskan dan upscale ke resolusi final (M) ← T1.5, T1.6
-- [ ] T1.9 Ekstrak frame WebP dan buat `manifest.json` (M) ← T1.8
-
+- [x] T1.2 Skrip `pipeline/gen-scenes.ps1`: kirim graf T2I per adegan, simpan PNG dan sidecar (M) ← T1.1
+- [x] T1.3 Tiga kandidat per adegan dan pemilihan (M) ← T1.2
+- [x] T1.4 Render gambar 6 adegan terpilih (L) ← T0.6, T1.3
+- [ ] T1.5 Sambungan loop: adegan 6 menembus ke adegan 1 (M) ← T1.4
+- [ ] T1.6 Pencocokan warna antar adegan (M) ← T1.4
+- [ ] T1.7 `check-seams.mjs`: pemeriksa lonjakan selisih antar frame (M) ← T1.4
+- [ ] T1.8 Putuskan resolusi final dan render frame zoom prosedural (M) ← T1.5, T1.6
+- [ ] T1.9 Frame WebP di `public/frames/` dan `manifest.json` (M) ← T1.8
 ## Fase 2 — Aplikasi React
 
 - [ ] T2.1 Vite + React + TS, `base: './'`, ESLint (S)
@@ -84,6 +83,7 @@ Gerbang: T0.3 gagal (Wan tidak zoom lurus), hibrida dipilih di T0.6 (D10). T0.3-
 - [ ] Versi portrait
 - [ ] Dunia tambahan atau cabang
 - [ ] Unggah gambar sendiri sebagai adegan pertama
+
 
 
 

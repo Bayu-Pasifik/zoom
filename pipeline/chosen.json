@@ -1,0 +1,11 @@
+{
+  "note": "Kandidat terpilih per adegan (T1.3). Dipilih manual: titik pusat (pupil, gudang, pintu, gerbang, mata) paling tepat di tengah.",
+  "scenes": [
+    { "id": "s01", "name": "eye", "seed": 102, "layer": 0, "portalDia": 0.15, "zoom": 4 },
+    { "id": "s02", "name": "city", "seed": 102, "layer": 1, "portalDia": 0.08, "zoom": 4 },
+    { "id": "s03", "name": "street", "seed": 102, "layer": 1, "portalDia": 0.17, "zoom": 4 },
+    { "id": "s04", "name": "warehouse", "seed": 102, "layer": 2, "portalDia": 0.05, "zoom": 4 },
+    { "id": "s05", "name": "portal", "seed": 101, "layer": 3, "portalDia": 0.46, "zoom": 2.2 },
+    { "id": "s06", "name": "otherworld", "seed": 102, "layer": 4, "portalDia": 0.35, "zoom": 2.8 }
+  ]
+}

@@ -1,4 +1,4 @@
-# Roadmap dan Daftar Tugas
+﻿# Roadmap dan Daftar Tugas
 
 Stack web: React 18 + Vite + TypeScript. Deploy statis ke web (GitHub Pages, atau Vercel/Netlify bila ingin domain sendiri).
 
@@ -20,6 +20,8 @@ Ukuran: S = kurang dari 1 jam, M = beberapa jam, L = sehari atau lebih.
 Gerbang: lanjut ke Fase 1 hanya jika T0.5 lulus atau hibrida dipilih.
 
 ## Fase 1 — Seluruh rantai aset
+
+> Diperbarui 2026-12-03 (D10): jalur hibrida. Wan tidak dipakai untuk zoom. Zoom dibuat prosedural dari gambar Z-Image 1600x896 lewat pipeline/render-frames.mjs (sharp); adegan berikutnya muncul dari pusat adegan sekarang. T1.2-T1.9 dibaca sesuai TASK.md.
 
 | ID | Tugas | Ukuran | Selesai bila |
 | --- | --- | --- | --- |
@@ -79,3 +81,4 @@ Gerbang: lanjut ke Fase 1 hanya jika T0.5 lulus atau hibrida dipilih.
 - Versi portrait
 - Dunia tambahan atau cabang
 - Unggah gambar sendiri sebagai adegan pertama (v2)
+
