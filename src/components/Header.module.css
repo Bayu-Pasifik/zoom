@@ -1,0 +1,15 @@
+.header {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 20; display: flex; justify-content: space-between; align-items: center; pointer-events: none;
+  padding: max(16px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) 28px max(20px, env(safe-area-inset-left));
+  background: linear-gradient(var(--scrim), transparent);
+}
+.title { margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; }
+.right { display: flex; align-items: center; gap: 12px; }
+.buffer { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); opacity: 0; transition: opacity 300ms; }
+.buffer[data-show='true'] { opacity: 1; }
+.help {
+  pointer-events: auto; width: 32px; height: 32px; border-radius: 50%; font: inherit; font-size: 14px; color: var(--fg); cursor: pointer;
+  background: transparent; border: 1px solid rgba(232, 230, 223, 0.4);
+}
+.help:hover { border-color: var(--accent); }
+.help:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

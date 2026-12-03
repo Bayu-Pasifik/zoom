@@ -7,6 +7,8 @@ import { FrameLoader } from './FrameLoader';
 export interface EngineOptions {
   baseUrl: string;
   reducedMotion: boolean;
+  /** Lapisan awal (deep link), indeks 0-based. */
+  initialLayer?: number;
 }
 
 /** Merakit input, pemuat frame, dan renderer. Tidak bergantung pada React. */
@@ -25,6 +27,7 @@ export class ZoomEngine {
   private fade: { snap: HTMLCanvasElement; start: number } | null = null;
   private renderMs: number[] = [];
   private currentLayer = -1;
+  private startScene = 0;
 
   constructor(canvas: HTMLCanvasElement, private manifest: Manifest, opts: EngineOptions) {
     this.loader = new FrameLoader(manifest, opts.baseUrl);
@@ -39,6 +42,11 @@ export class ZoomEngine {
     this.loader.onLoad = () => { this.dirty = true; };
     this.renderer.onResize = () => { this.dirty = true; };
     this.detach = this.controller.attach(canvas);
+    const idx = manifest.scenes.findIndex(sc => sc.layer === opts.initialLayer);
+    if (idx > 0) {
+      this.startScene = idx;
+      this.controller.depth = this.controller.target = this.loader.sceneStart(idx);
+    }
   }
 
   /** Muat adegan 1, lalu mulai render. Menolak bila pemuatan gagal. */
@@ -47,7 +55,7 @@ export class ZoomEngine {
     store.set({ isLoading: true, progress: 0, error: null });
     this.last = performance.now();
     this.raf = requestAnimationFrame(this.frame);
-    await this.loader.loadScene(0, p => store.set({ progress: p }));
+    await this.loader.loadScene(this.startScene, p => store.set({ progress: p }));
     this.loader.unpinAll();
     store.set({ isLoading: false, progress: 1 });
     this.dirty = true;
@@ -66,10 +74,13 @@ export class ZoomEngine {
   get layerCount() { return this.manifest.layers.length; }
   get currentLayerIndex() { return this.currentLayer < 0 ? 0 : this.currentLayer; }
 
-  jumpToLayer(layer: number) {
+  /** Pindah ke lapisan; instant melompat tanpa animasi (dipakai deep link). */
+  jumpToLayer(layer: number, instant = false) {
     const i = this.manifest.scenes.findIndex(s => s.layer === layer);
     if (i < 0) return;
-    this.controller.jumpTo(this.loader.sceneStart(i));
+    this.controller.jumpTo(this.loader.sceneStart(i), !instant);
+    if (instant) this.controller.depth = this.controller.target;
+    this.dirty = true;
     store.set({ hasInteracted: true });
   }
 

@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { ZoomEngine } from '../engine';
 import { store, useStore } from '../store';
+import { parseLayerHash } from '../hooks/useHashLayer';
 import type { Manifest } from '../types';
 import styles from './ZoomCanvas.module.css';
 
@@ -19,7 +20,7 @@ export default function ZoomCanvas({ manifest, reducedMotion, onEngine }: Props)
 
   useEffect(() => {
     const canvas = ref.current!;
-    const engine = new ZoomEngine(canvas, manifest, { baseUrl: import.meta.env.BASE_URL, reducedMotion });
+    const engine = new ZoomEngine(canvas, manifest, { baseUrl: import.meta.env.BASE_URL, reducedMotion, initialLayer: parseLayerHash(window.location.hash, manifest.layers.length) ?? undefined });
     engineRef.current = engine;
     onEngine(engine);
     engine.start().catch(e => store.set({ error: String(e.message ?? e), isLoading: false }));

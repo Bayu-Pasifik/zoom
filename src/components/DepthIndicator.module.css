@@ -1,0 +1,14 @@
+.indicator {
+  position: fixed; left: max(20px, env(safe-area-inset-left)); bottom: max(20px, env(safe-area-inset-bottom));
+  margin: 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--fg);
+  text-shadow: 0 0 12px var(--scrim), 0 0 2px var(--scrim); pointer-events: none; z-index: 10;
+}
+.num { color: var(--accent); }
+.title {
+  position: fixed; left: 0; right: 0; bottom: 22vh; text-align: center; pointer-events: none; z-index: 10;
+  opacity: 0; transform: translateY(8px); transition: opacity 500ms var(--ease), transform 500ms var(--ease);
+  text-shadow: 0 0 24px var(--scrim), 0 0 4px var(--scrim);
+}
+.title[data-show='true'] { opacity: 1; transform: none; }
+.h { margin: 0; font-family: var(--font-title); font-weight: 400; font-size: clamp(28px, 5vw, 40px); }
+.sub { margin: 6px 0 0; font-size: 14px; letter-spacing: 0.08em; color: var(--fg); opacity: 0.8; }
