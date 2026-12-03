@@ -64,7 +64,7 @@ Gerbang: T0.3 gagal (Wan tidak zoom lurus), hibrida dipilih di T0.6 (D10). T0.3-
 ## Fase 4 — Taruh di web
 
 - [x] T4.1 Repo GitHub, Git LFS atau hosting aset terpisah (S)
-- [ ] T4.2 GitHub Actions: build lalu deploy ke Pages (S) ← T4.1
+- [x] T4.2 GitHub Actions: build lalu deploy ke Pages (S) ← T4.1
 - [ ] T4.3 Cache panjang untuk `frames/` (S) ← T4.2
 - [ ] T4.4 Domain kustom dan HTTPS (S, opsional) ← T4.2
 - [ ] T4.5 README publik, gambar sampul, rekaman layar (S) ← T3.10
