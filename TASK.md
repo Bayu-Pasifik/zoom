@@ -67,7 +67,7 @@ Gerbang: T0.3 gagal (Wan tidak zoom lurus), hibrida dipilih di T0.6 (D10). T0.3-
 - [x] T4.2 GitHub Actions: build lalu deploy ke Pages (S) ← T4.1
 - [x] T4.3 Cache panjang untuk `frames/` (S) ← T4.2
 - [-] T4.4 Domain kustom dan HTTPS (S, opsional) ← T4.2
-- [ ] T4.5 README publik, gambar sampul, rekaman layar (S) ← T3.10
+- [x] T4.5 README publik, gambar sampul, rekaman layar (S) ← T3.10
 - [ ] T4.6 Tag rilis v1.0.0 (S) ← T4.5
 
 ## Pertanyaan terbuka (blokir bila belum dijawab)
