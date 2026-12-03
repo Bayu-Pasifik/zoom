@@ -1,0 +1,110 @@
+{
+ "version": 1,
+ "width": 960,
+ "height": 540,
+ "fps": 24,
+ "format": "webp",
+ "totalFrames": 360,
+ "totalBytes": 8226646,
+ "layers": [
+  {
+   "index": 0,
+   "name": "Mata",
+   "subtitle": "Mulai dari sini."
+  },
+  {
+   "index": 1,
+   "name": "Kota",
+   "subtitle": "Di dalam mata."
+  },
+  {
+   "index": 2,
+   "name": "Gudang",
+   "subtitle": "Di dalam kota."
+  },
+  {
+   "index": 3,
+   "name": "Gerbang",
+   "subtitle": "Di dalam gudang."
+  },
+  {
+   "index": 4,
+   "name": "Dunia lain",
+   "subtitle": "Di dalam gerbang."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "scene-01",
+   "name": "eye",
+   "layer": 0,
+   "frames": 60,
+   "pattern": "frames/scene-01/{n}.webp",
+   "pad": 4,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "scene-02",
+   "name": "city",
+   "layer": 1,
+   "frames": 60,
+   "pattern": "frames/scene-02/{n}.webp",
+   "pad": 4,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "scene-03",
+   "name": "street",
+   "layer": 1,
+   "frames": 60,
+   "pattern": "frames/scene-03/{n}.webp",
+   "pad": 4,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "scene-04",
+   "name": "warehouse",
+   "layer": 2,
+   "frames": 60,
+   "pattern": "frames/scene-04/{n}.webp",
+   "pad": 4,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "scene-05",
+   "name": "portal",
+   "layer": 3,
+   "frames": 60,
+   "pattern": "frames/scene-05/{n}.webp",
+   "pad": 4,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "scene-06",
+   "name": "otherworld",
+   "layer": 4,
+   "frames": 60,
+   "pattern": "frames/scene-06/{n}.webp",
+   "pad": 4,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

@@ -30,11 +30,11 @@ Gerbang: T0.3 gagal (Wan tidak zoom lurus), hibrida dipilih di T0.6 (D10). T0.3-
 - [x] T1.2 Skrip `pipeline/gen-scenes.ps1`: kirim graf T2I per adegan, simpan PNG dan sidecar (M) ← T1.1
 - [x] T1.3 Tiga kandidat per adegan dan pemilihan (M) ← T1.2
 - [x] T1.4 Render gambar 6 adegan terpilih (L) ← T0.6, T1.3
-- [ ] T1.5 Sambungan loop: adegan 6 menembus ke adegan 1 (M) ← T1.4
-- [ ] T1.6 Pencocokan warna antar adegan (M) ← T1.4
-- [ ] T1.7 `check-seams.mjs`: pemeriksa lonjakan selisih antar frame (M) ← T1.4
-- [ ] T1.8 Putuskan resolusi final dan render frame zoom prosedural (M) ← T1.5, T1.6
-- [ ] T1.9 Frame WebP di `public/frames/` dan `manifest.json` (M) ← T1.8
+- [x] T1.5 Sambungan loop: adegan 6 menembus ke adegan 1 (M) ← T1.4
+- [x] T1.6 Pencocokan warna antar adegan (M) ← T1.4
+- [x] T1.7 `check-seams.mjs`: pemeriksa lonjakan selisih antar frame (M) ← T1.4
+- [x] T1.8 Putuskan resolusi final dan render frame zoom prosedural (M) ← T1.5, T1.6
+- [x] T1.9 Frame WebP di `public/frames/` dan `manifest.json` (M) ← T1.8
 ## Fase 2 — Aplikasi React
 
 - [ ] T2.1 Vite + React + TS, `base: './'`, ESLint (S)
@@ -72,9 +72,9 @@ Gerbang: T0.3 gagal (Wan tidak zoom lurus), hibrida dipilih di T0.6 (D10). T0.3-
 
 ## Pertanyaan terbuka (blokir bila belum dijawab)
 
-- [ ] Resolusi final: 832x480 di-upscale atau 1280x704? (blokir T1.8)
+- [x] Resolusi final: 960x540 (D11)
 - [ ] Perlu versi portrait? (tidak blokir v1)
-- [ ] Gaya visual final (blokir T1.4)
+- [x] Gaya visual final: sinematik surealis (D5)
 - [ ] Audio di v1? (blokir T3.7)
 - [ ] Nama dan domain publik (blokir T4.4)
 

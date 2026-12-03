@@ -1,0 +1,7 @@
+{
+  "name": "zoom-pipeline",
+  "private": true,
+  "type": "module",
+  "description": "Skrip aset: zoom prosedural, pemeriksa sambungan, ekspor WebP",
+  "dependencies": { "sharp": "^0.34.0" }
+}

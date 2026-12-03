@@ -53,12 +53,18 @@ Keputusan: zoom dibuat prosedural (skala kamera eksponensial pada gambar Z-Image
 Alasan: uji T0.3 pada 4 kandidat menunjukkan Wan 5B tidak mau zoom lurus. Hibrida stabil, titik fokus pasti di tengah, dan ukuran aset kecil.
 Dampak: T0.3-T0.5 dilewati. Rantai frame terakhir ke gambar awal (T0.4-T0.5) tidak dipakai. Tugas Fase 1 perlu disesuaikan: gambar 'dalam gambar' per adegan, renderer zoom prosedural.
 
+## D11 — Resolusi final 960x540, 60 frame per adegan (2026-12-03)
+
+Keputusan: frame final 960x540 WebP kualitas 72, 60 frame per adegan (6 adegan = 360 frame, 7,8 MB). Sumber gambar 1600x896 sehingga tidak ada upscale.
+Alasan: jauh di bawah anggaran 40 MB; bitmap 960x540 (±2 MB) membuat jendela memori ±100 frame sekitar 200 MB, aman untuk ponsel kelas menengah. 1280x720 menambah memori 1,8x tanpa selisih terlihat pada zoom prosedural.
+Pertanyaan terbuka terjawab: resolusi final, orientasi landscape (D4), gaya sinematik surealis (D5).
+
 ## Hal yang masih perlu data
 
 | Item | Cara memutuskan |
 | --- | --- |
 | Waktu render per klip di GPU lokal | Terukur: ±60 detik per kandidat 832x480 / 49 frame (T0.2) |
-| Ukuran total aset sebenarnya | Hitung setelah ekstraksi frame |
+| Ukuran total aset sebenarnya | Terukur: 7,8 MB (T1.9) |
 | Perlu portrait? | Uji `cover` di ponsel setelah prototipe |
 | WebP atau AVIF | Bandingkan ukuran dan kecepatan dekode di perangkat nyata |
 
