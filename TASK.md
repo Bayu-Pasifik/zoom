@@ -56,7 +56,7 @@ Gerbang: T0.3 gagal (Wan tidak zoom lurus), hibrida dipilih di T0.6 (D10). T0.3-
 - [x] T3.4 `<StepButtons>` dan mode reduced motion (M) ← T2.7
 - [x] T3.5 Deep link `#lapisan-N` (S) ← T2.7
 - [x] T3.6 Grain film dan skala halus (S) ← T2.6
-- [ ] T3.7 Tombol suara dan ambient, mati default (M, opsional)
+- [-] T3.7 Tombol suara dan ambient, mati default (M, opsional)
 - [ ] T3.8 SEO, Open Graph, favicon, judul (S)
 - [ ] T3.9 Optimasi ukuran: WebP/AVIF, kualitas, pemisahan paket (M) ← T1.9, T2.6
 - [ ] T3.10 Uji perangkat dan Lighthouse (M) ← T3.9, lihat [docs/TESTING.md](docs/TESTING.md)
@@ -75,7 +75,7 @@ Gerbang: T0.3 gagal (Wan tidak zoom lurus), hibrida dipilih di T0.6 (D10). T0.3-
 - [x] Resolusi final: 960x540 (D11)
 - [ ] Perlu versi portrait? (tidak blokir v1)
 - [x] Gaya visual final: sinematik surealis (D5)
-- [ ] Audio di v1? (blokir T3.7)
+- [x] Audio di v1: tidak (D6, T3.7 dilewati)
 - [ ] Nama dan domain publik (blokir T4.4)
 
 ## Setelah v1

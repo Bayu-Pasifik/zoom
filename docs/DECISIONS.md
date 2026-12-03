@@ -59,6 +59,11 @@ Keputusan: frame final 960x540 WebP kualitas 72, 60 frame per adegan (6 adegan =
 Alasan: jauh di bawah anggaran 40 MB; bitmap 960x540 (±2 MB) membuat jendela memori ±100 frame sekitar 200 MB, aman untuk ponsel kelas menengah. 1280x720 menambah memori 1,8x tanpa selisih terlihat pada zoom prosedural.
 Pertanyaan terbuka terjawab: resolusi final, orientasi landscape (D4), gaya sinematik surealis (D5).
 
+## D12 — Deep link memakai nomor indikator (0-based) (2026-12-03)
+
+Keputusan: #lapisan-N memakai nomor yang sama dengan indikator UI (00 Mata ... 04 Dunia lain); #lapisan-3 = Gerbang. PRD F9 menyebut #lapisan-3 sebagai Gudang (penomoran 1-based); DESIGN dan indikator 0-based yang dipakai.
+Audio ambient (T3.7) dilewati di v1 sesuai D6; tombol suara tidak ada di Header.
+
 ## Hal yang masih perlu data
 
 | Item | Cara memutuskan |
