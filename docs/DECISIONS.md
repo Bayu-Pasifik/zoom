@@ -47,6 +47,12 @@ Alasan: pengguna ingin proyek web berbasis React. Nilai kedalaman berubah per fr
 Keputusan: GitHub Pages lewat Actions. Vercel atau Netlify hanya jika butuh domain dan header cache kustom.
 Alasan: gratis, sudah dipakai di proyek motion-lab. Aset frame yang besar mungkin perlu Git LFS atau hosting statis terpisah.
 
+## D10 — Jalur aset hibrida, bukan rantai Wan penuh (2026-12-03)
+
+Keputusan: zoom dibuat prosedural (skala kamera eksponensial pada gambar Z-Image beresolusi tinggi, crossfade ke gambar adegan berikutnya saat memenuhi layar). Wan 2.2 5B hanya opsional untuk gerak mikro.
+Alasan: uji T0.3 pada 4 kandidat menunjukkan Wan 5B tidak mau zoom lurus. Hibrida stabil, titik fokus pasti di tengah, dan ukuran aset kecil.
+Dampak: T0.3-T0.5 dilewati. Rantai frame terakhir ke gambar awal (T0.4-T0.5) tidak dipakai. Tugas Fase 1 perlu disesuaikan: gambar 'dalam gambar' per adegan, renderer zoom prosedural.
+
 ## Hal yang masih perlu data
 
 | Item | Cara memutuskan |
@@ -59,4 +65,5 @@ Alasan: gratis, sudah dipakai di proyek motion-lab. Aset frame yang besar mungki
 ## Temuan T0.3 — Wan 5B tidak melakukan zoom lurus (2026-12-03)
 
 Uji 4 kandidat i2v dari mata (prompt dasar seed 201; prompt zoom tegas seed 301-303). Hasil: mata hanya bergoyang kecil, tidak membesar, kota di pupil tidak tumbuh. Seed 301 membuat mata meleleh dan berakhir kabur. T0.3 belum lulus. Opsi: coba prompt/LoRA lain, atau pilih hibrida (CONTENT-PIPELINE §9) di T0.6.
+
 
