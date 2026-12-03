@@ -1,6 +1,0 @@
-- generic [ref=e2]:
-  - 'img "Gambar yang bisa di-zoom tanpa batas. Lapisan 0: Mata." [ref=e3]'
-  - status [ref=e4]:
-    - generic [ref=e5]:
-      - paragraph [ref=e6]: Membuka mata...
-      - progressbar [ref=e7]
