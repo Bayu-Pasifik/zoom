@@ -1,4 +1,4 @@
-# Catatan Keputusan
+﻿# Catatan Keputusan
 
 Format: konteks, keputusan, alasan. Perbarui bila keputusan berubah.
 
@@ -51,7 +51,12 @@ Alasan: gratis, sudah dipakai di proyek motion-lab. Aset frame yang besar mungki
 
 | Item | Cara memutuskan |
 | --- | --- |
-| Waktu render per klip di GPU lokal | Ukur pada klip pertama, catat di sini |
+| Waktu render per klip di GPU lokal | Terukur: ±60 detik per kandidat 832x480 / 49 frame (T0.2) |
 | Ukuran total aset sebenarnya | Hitung setelah ekstraksi frame |
 | Perlu portrait? | Uji `cover` di ponsel setelah prototipe |
 | WebP atau AVIF | Bandingkan ukuran dan kecepatan dekode di perangkat nyata |
+
+## Temuan T0.3 — Wan 5B tidak melakukan zoom lurus (2026-12-03)
+
+Uji 4 kandidat i2v dari mata (prompt dasar seed 201; prompt zoom tegas seed 301-303). Hasil: mata hanya bergoyang kecil, tidak membesar, kota di pupil tidak tumbuh. Seed 301 membuat mata meleleh dan berakhir kabur. T0.3 belum lulus. Opsi: coba prompt/LoRA lain, atau pilih hibrida (CONTENT-PIPELINE §9) di T0.6.
+
